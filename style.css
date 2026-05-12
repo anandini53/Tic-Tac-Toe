@@ -15,7 +15,6 @@ body {
     align-items: center;
     gap: 100px;
 }
-
 .gameContainer .titleSection {
     padding: 0px 34px;
     display: flex;
@@ -32,13 +31,12 @@ body {
     -webkit-text-fill-color: transparent;
 
 }
-
 .gameContainer .titleSection  .game-turn-details-container {
     display: flex;
     justify-content: center;
     align-items: center;
 }
-.game-turn-details-container span {
+.gameContainer .titleSection .game-turn-details-container span {
     font-size: 22px;
 }
 .gameContainer .titleSection .game-turn-details-container button {
@@ -88,7 +86,6 @@ body {
 .actualGameContainer .game-row .box.box-top {
     border-top: 0;
 }
-
 .modal {
     display: none;
     /* display: flex; */
@@ -102,7 +99,6 @@ body {
     align-items: center;
     z-index: 1000;
 }
-
 .modal .modalContainer {
     background-color: white;
     padding: 2.5rem;
@@ -112,7 +108,6 @@ body {
     min-width: 300px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
 }
-
 .modal .modalContainer h2 {
     color: #da1789;
     margin-bottom: 1.5rem;
@@ -129,7 +124,6 @@ body {
     transition: background-color 0.3s ease;
 
 }
-
 @keyframes modalPopup {
     from {
         transform: scale(0.8);
@@ -140,7 +134,6 @@ body {
         opacity: 1;
     }
 }
-
 @media (max-width: 821px) {
     .gameContainer .titleSection h1 {
         font-size: 2rem;
